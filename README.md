@@ -56,21 +56,7 @@ I work across web applications, interface design, production server infrastructu
 
 ---
 
-### `03` · Selected Works · [`unkronnn.my.id/portfolio`](https://unkronnn.my.id/portfolio)
-
-| Year | Project | Role | Scope & Stack |
-| :--- | :--- | :--- | :--- |
-| `2026` | [**Resik — Bank Sampah Digital**](https://github.com/unkronnn/Resik) | Full-Stack Developer | Spring Boot 3.2.5 · PostgreSQL 16 · Kotlin/Compose · JavaFX 21 · OpenPDF |
-| `2026` | [**SIMAK UHB**](https://unkronnn.my.id/portfolio) | UI/UX & Frontend Builder | Student Academic Portal · Anti-Clash KRS · QR Check-in · Design System |
-| `2026` | [**HarapanCare**](https://unkronnn.my.id/portfolio) | Product Designer & Prototyper | Campus Health & Counseling Mobile App · Private Clinic Booking |
-| `2025` | [**KonekPOS**](https://unkronnn.my.id/portfolio) | UI/UX & Frontend Developer | Culinary Ordering & Kitchen Display System (KDS) for UMKM |
-| `2025` | [**UHB EventHub**](https://unkronnn.my.id/portfolio) | Full-Stack Web Developer | Campus Seminar Portal · React Dashboard · Event Operations |
-| `2024` | [**SakuKu**](https://unkronnn.my.id/portfolio) | UI/UX Designer | Student Budgeting & Split-Bill Mobile Fintech App |
-| `2024` | [**TransBanyumas**](https://unkronnn.my.id/portfolio) | Frontend & UI Designer | Purwokerto Stop & Route Explorer · Responsive Web |
-
----
-
-### `04` · Experience Ledger
+### `03` · Experience Ledger
 
 | Period | Role | Organization | Focus |
 | :--- | :--- | :--- | :--- |
@@ -83,7 +69,7 @@ I work across web applications, interface design, production server infrastructu
 
 ---
 
-### `05` · Stack & Tooling
+### `04` · Stack & Tooling
 
 <p align="center">
   <picture>
@@ -95,7 +81,7 @@ I work across web applications, interface design, production server infrastructu
 
 ---
 
-### `06` · Honors, Leadership & Setup
+### `05` · Honors, Leadership & Setup
 
 <table>
   <tr>
@@ -120,7 +106,7 @@ I work across web applications, interface design, production server infrastructu
 
 ---
 
-### `07` · Connect
+### `06` · Connect
 
 <p align="center">
   <a href="https://unkronnn.my.id"><strong>unkronnn.my.id</strong></a> &nbsp;·&nbsp;
