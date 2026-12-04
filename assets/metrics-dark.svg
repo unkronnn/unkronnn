@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="108" viewBox="0 0 1200 108" fill="none">
+  <g>
+    <rect x="0.0" y="1" width="286" height="106" rx="14" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="20.0" y="1" width="44" height="3" rx="1.5" fill="#17C964"/>
+    <text x="20.0" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#71717A">BUILDING SINCE</text>
+    <text x="20.0" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6" fill="#FAFAFA">2019 — Present</text>
+    <text x="20.0" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1AA">+7 years shipping products &amp; infra</text>
+  </g>
+  <g>
+    <rect x="304.7" y="1" width="286" height="106" rx="14" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="324.7" y="1" width="44" height="3" rx="1.5" fill="#006FEE"/>
+    <text x="324.7" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#71717A">CURRENT FOCUS</text>
+    <text x="324.7" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6" fill="#FAFAFA">CTO &amp; Developer</text>
+    <text x="324.7" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1AA">Web apps · UI/UX · Server systems</text>
+  </g>
+  <g>
+    <rect x="609.3" y="1" width="286" height="106" rx="14" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="629.3" y="1" width="44" height="3" rx="1.5" fill="#9353D3"/>
+    <text x="629.3" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#71717A">EDUCATION</text>
+    <text x="629.3" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6" fill="#FAFAFA">S1 Informatics</text>
+    <text x="629.3" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1AA">Universitas Harapan Bangsa · Sem 3</text>
+  </g>
+  <g>
+    <rect x="914.0" y="1" width="286" height="106" rx="14" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="934.0" y="1" width="44" height="3" rx="1.5" fill="#F5A524"/>
+    <text x="934.0" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#71717A">INTERACTIVE CV</text>
+    <text x="934.0" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6" fill="#FAFAFA">unkronnn.my.id</text>
+    <text x="934.0" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1AA">Case studies · Resume · Portfolio</text>
+  </g>
+</svg>

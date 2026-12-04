@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none">
+  <rect x="1" y="1" width="1198" height="70" rx="14" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="24" y="21" width="38" height="28" rx="7" fill="#09090B"/>
+  <text x="43" y="40" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#FAFAFA">SM.</text>
+  <text x="76" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#09090B">Syukron Maulana</text>
+  <text x="76" y="51" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">BANYUMAS, INDONESIA · S1 INFORMATICS, UHB · BUILDING SINCE 2019</text>
+  <circle cx="964" cy="36" r="3.5" fill="#16A34A"/>
+  <text x="976" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#1D4ED8">https://unkronnn.my.id</text>
+</svg>
