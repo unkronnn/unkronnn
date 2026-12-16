@@ -1,129 +1,76 @@
-<!-- Atomic Obsidian Profile · Synced with https://unkronnn.my.id -->
+# Syukron Maulana
 
-<p align="center">
-  <a href="https://unkronnn.my.id">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Syukron Maulana — Software Developer, CTO &amp; UI/UX Builder" src="./assets/hero-dark.svg" width="100%" />
-    </picture>
-  </a>
-</p>
+Software developer based in Banyumas, Indonesia, pursuing a B.Sc. in Informatics at Universitas Harapan Bangsa. Since 2019, I have built web applications, cross-platform desktop and mobile software, and Linux server infrastructure.
 
-<p align="center">
-  <a href="https://unkronnn.my.id"><img src="https://img.shields.io/badge/Portfolio-unkronnn.my.id-006FEE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://unkronnn.my.id/resume.html"><img src="https://img.shields.io/badge/Interactive%20CV-Resume-18181B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Interactive CV" /></a>
-  <a href="mailto:s.ssyukronmaulana@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/6285701678313"><img src="https://img.shields.io/badge/WhatsApp-Chat-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://www.instagram.com/unkronnn/"><img src="https://img.shields.io/badge/Instagram-@unkronnn-18181B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
+Right now, I serve as Chief Technology Officer at Arulla (Cahaya Bulan), build web products at TanataOne, manage digital marketing campaigns at [Futura Technology](https://futuratechnology.id/), and intern with the Marketing and Public Relations Office at Universitas Harapan Bangsa.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="Key Metrics" src="./assets/metrics-dark.svg" width="100%" />
-  </picture>
-</p>
+[unkronnn.my.id](https://unkronnn.my.id) · [Curriculum Vitae](https://unkronnn.my.id/resume.html) · [s.ssyukronmaulana@gmail.com](mailto:s.ssyukronmaulana@gmail.com) · [Instagram](https://www.instagram.com/unkronnn/)
 
 ---
 
-### `01` · About
+## Selected Open Source
 
-I'm **Syukron Maulana** (`@unkronnn`), a software developer and UI/UX builder based in **Banyumas, Indonesia**, with **+7 years** of experience crafting digital products, web interfaces, and server systems. Currently pursuing **S1 Informatics** at **Universitas Harapan Bangsa**.
+### [Resik](https://github.com/unkronnn/Resik)
+`Java 17` · `Spring Boot` · `PostgreSQL` · `JavaFX 21` · `Kotlin`
 
-I work across web applications, interface design, production server infrastructure, and digital marketing — combining data insights, technical precision, and human intuition.
+Digital waste bank platform connecting residents and waste bank operators across Android, Windows, and macOS. Built on a Spring Boot 3.2.5 and PostgreSQL 16 backend with digital wallet ledgers, transaction audit logs, CSV and PDF reporting via OpenPDF, and JUnit 5 transaction-integrity tests.
 
----
+### [DODIT Film Skills](https://github.com/unkronnn/dodit-film-skills)
+`TypeScript` · `Remotion` · `Agent Skills`
 
-### `02` · Flagship Open Source
+Open-source Agent Skill package (MIT) for AI coding agents including Antigravity, Claude Code, Cursor, and Codex. Automates serialized 2D silhouette short-film production from scriptwriting and voiceover synthesis to multi-angle Remotion rendering (9:16 and 16:9) and multi-platform scheduling.
 
-<p align="center">
-  <a href="https://github.com/unkronnn/Resik">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-resik-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/featured-resik-light.svg" />
-      <img alt="Resik — Bank Sampah Digital" src="./assets/featured-resik-dark.svg" width="100%" />
-    </picture>
-  </a>
-</p>
+### [DoengExchangeSync](https://github.com/unkronnn/DoengExchangeSync)
+`TypeScript` · `Java` · `Paper API` · `MySQL`
 
-<p align="center">
-  <a href="https://github.com/unkronnn/Resik/releases"><img src="https://img.shields.io/github/v/release/unkronnn/Resik?style=flat-square&label=Latest%20Release&color=006FEE" alt="Latest Release" /></a>
-  <a href="https://github.com/unkronnn/Resik/stargazers"><img src="https://img.shields.io/github/stars/unkronnn/Resik?style=flat-square&color=18181B" alt="Stars" /></a>
-  <a href="https://github.com/unkronnn/Resik"><img src="https://img.shields.io/badge/License-MIT-16A34A?style=flat-square" alt="License" /></a>
-</p>
+Reverse-flow account verification bridge between Discord (`Discord.js v14`) and Minecraft (`Paper API 1.21.3`), using ephemeral 15-minute verification codes and asynchronous HikariCP database queries.
 
----
+### [RelivedBOT](https://github.com/unkronnn/RelivedBOT)
+`TypeScript` · `Discord.js`
 
-### `03` · Experience Ledger
+Support and server administration bot built for Relived Roleplay, automating thread-based ticketing and modal intake forms.
 
-| Period | Role | Organization | Focus |
+## Experience
+
+| Period | Role | Organization | Scope |
 | :--- | :--- | :--- | :--- |
-| `2026 — Present` | **Digital Marketing** | [Futura Technology](https://futuratechnology.id/) | Digital campaigns, brand positioning & growth content |
-| `2026 — Present` | **Developer** | **TanataOne** | Web applications, user interfaces & product engineering |
-| `2025 — Present` | **Marketing & PR Intern** | **LPH · Universitas Harapan Bangsa** | Institutional communications, digital media & outreach |
-| `2019 — Present` | **Chief Technology Officer** | **Arulla — Cahaya Bulan** | Technical architecture, deployments & platform operations |
-| `2023 — 2024` | **Chief Technology Officer** | **SpaceCloud** | Server infrastructure, deployment configuration & ops |
-| `2019 — 2023` | **Server Developer** | **Totem Craft · Kress Network** | Custom plugins, gameplay systems & live backend ops |
+| 2026 - Present | Software Developer | TanataOne | Web applications, frontend architecture, and product interfaces |
+| 2026 - Present | Digital Marketing | [Futura Technology](https://futuratechnology.id/) | Growth campaigns, brand positioning, and digital content |
+| 2025 - Present | Marketing & PR Intern | Universitas Harapan Bangsa | Institutional communications, digital media, and admissions outreach |
+| 2019 - Present | Chief Technology Officer | Arulla (Cahaya Bulan) | Technical architecture, web platforms, and production operations |
+| 2023 - 2024 | Chief Technology Officer | SpaceCloud | Cloud server architecture, deployment configuration, and operations |
+| 2019 - 2023 | Server Developer | Totem Craft, Kress Network | Multiplayer server infrastructure, custom plugins, and backend tuning |
 
----
+## Technical Stack
 
-### `04` · Stack & Tooling
+**Frontend & Design**
+`TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Remotion` · `Figma` · `Framer`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img alt="Tech Stack & Tooling" src="./assets/stack-dark.svg" width="100%" />
-  </picture>
-</p>
+**Backend, Desktop & Mobile**
+`Java 17` · `Spring Boot` · `Kotlin` · `JavaFX 21` · `Node.js` · `Python`
 
----
+**Data & Infrastructure**
+`PostgreSQL` · `MySQL` · `Supabase` · `Docker` · `Linux VPS` · `GitHub`
 
-### `05` · Honors, Leadership & Setup
+## Recognition & Leadership
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Selected Honors &amp; Awards</strong><br /><br />
-      &bull; <strong>Silver Medal</strong> — OSI Informatics 2024<br />
-      &bull; <strong>2nd Runner-Up</strong> — CodeCollab National Hackathon<br />
-      &bull; <strong>1st Place</strong> — Banyumas KRENOVA (UMKM)<br />
-      &bull; <strong>1st Place</strong> — FKIP UMP Creative Video<br />
-      &bull; <strong>Best Innovation</strong> — P5 Engineering Innovation
-    </td>
-    <td width="50%" valign="top">
-      <strong>Leadership &amp; Live Operations</strong><br /><br />
-      &bull; <strong>Media Commissioner</strong> — KPUM Universitas Harapan Bangsa<br />
-      &bull; <strong>FOH &amp; Event IT</strong> — Mitela Festival, PKKMB, English Fun, POMPROV<br />
-      &bull; <strong>Tournament System Admin</strong> — Kejurnas 2025 &amp; Kejurdo Karate<br />
-      &bull; <strong>Daily Setup</strong> — MacBook Air M4 · iPhone 17 Pro · AirPods Pro 2<br />
-      &bull; <strong>Off-Screen</strong> — Billiard (8-Ball / 9-Ball) · Live Stage Media
-    </td>
-  </tr>
-</table>
+**Education**
+- B.Sc. in Informatics, Faculty of Science and Technology, Universitas Harapan Bangsa (2025 - Present)
 
----
+**Selected Awards**
+- Silver Medal, Olimpiade Sains Indonesia (OSI) Informatics (2024)
+- 2nd Runner-Up (Harapan 2), CodeCollab National Hackathon
+- 1st Place, Banyumas KRENOVA Innovation Competition, MSME Category (2022)
+- 1st Place, FKIP UMP Regional Creative Video Competition
+- Best Innovation, P5 Engineering Innovation Competition, SMA N 1 Patikraja
 
-### `06` · Connect
+**Leadership & Technical Operations**
+- Media Commissioner, Student Election Commission (KPUM), Universitas Harapan Bangsa
+- IT Coordinator and Front of House (FOH) for campus events at Universitas Harapan Bangsa (POMPROV Central Java Basketball, Mitela Festival, PKKMB, English Fun)
+- Tournament System Administrator for regional and national karate championships in Banyumas (Kejurnas 2025, Kejurdo 2023 - 2025, O2SN, POPDA)
 
-<p align="center">
-  <a href="https://unkronnn.my.id"><strong>unkronnn.my.id</strong></a> &nbsp;·&nbsp;
-  <a href="https://unkronnn.my.id/resume.html">Interactive CV</a> &nbsp;·&nbsp;
-  <a href="mailto:s.ssyukronmaulana@gmail.com">s.ssyukronmaulana@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/unkronnn/">Instagram</a> &nbsp;·&nbsp;
-  <a href="https://www.threads.net/@unkronnn">Threads</a> &nbsp;·&nbsp;
-  <a href="https://www.tiktok.com/@unkronnn">TikTok</a> &nbsp;·&nbsp;
-  Discord <code>@unkronnn</code>
-</p>
+## Contact
 
-<p align="center">
-  <a href="https://unkronnn.my.id">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-      <img alt="Syukron Maulana — unkronnn.my.id" src="./assets/footer-dark.svg" width="100%" />
-    </picture>
-  </a>
-</p>
+For software engineering collaborations, freelance work, or inquiries, reach out via [email](mailto:s.ssyukronmaulana@gmail.com) or visit [unkronnn.my.id](https://unkronnn.my.id).
+
+Also on [Instagram](https://www.instagram.com/unkronnn/), [Threads](https://www.threads.net/@unkronnn), [TikTok](https://www.tiktok.com/@unkronnn), and Discord (`@unkronnn`).
